@@ -1,0 +1,10 @@
+/tmp/
+/target/
+__pycache__/
+*.pyc
+*.neo
+*.zip
+*.rgb
+*.mp4
+*.so
+*.dll

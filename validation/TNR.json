@@ -1,0 +1,158 @@
+{
+  "scenarios": [
+    {
+      "case": "aes-win",
+      "frames": 3777,
+      "video_sha256": "bf5375a3cb965e321a7327bc87ac8c2ace6cb37b9fd4bf2243618e3e9aa48682",
+      "inputs_sha256": "cd72cde90ef0338f40d1fcd0138ae4745160c3b74efdb84fecdccaa18e0b38c2",
+      "sound_commands": 475,
+      "pcm_identical": false,
+      "reference_pcm": "0fecfce794a95f60c3c0f60e9bb8537d29357ec04d89f23357a4bb8b782caa6a",
+      "current_pcm": "c5162dfa80ca87bfa6107f4134988c975308690e2425b8f26da8a91376406c63",
+      "rms_ratio": 1.0004502,
+      "rms_correlation": 0.9999525
+    },
+    {
+      "case": "aes-station",
+      "frames": 4209,
+      "video_sha256": "cbb96b2cd07bd8714e90e7ca8ca56381bc12bab177f9e53ad9bcb741041c25a2",
+      "inputs_sha256": "18359278e66280a16321a6c07c6c9a3025db87c6e6c7929ee318ef137325fc71",
+      "sound_commands": 475,
+      "pcm_identical": false,
+      "reference_pcm": "5afb7c8fb6f559c6366f1cf576622c59318f998b7c49b77fe7535044364e8acc",
+      "current_pcm": "4f3a9278c74b0a816fe5d60f0b485c79ef7037d2afe295d425c719e3437d6b97",
+      "rms_ratio": 1.0002578,
+      "rms_correlation": 0.999959
+    },
+    {
+      "case": "aes-lose",
+      "frames": 2737,
+      "video_sha256": "caf7bfdcb1bf41b7190a453852834868f5c588451ecd1e531fa60052c8e07761",
+      "inputs_sha256": "426e4e6f7e145806481652eb5912a78a63cd6fc0f6149ecbcee28a0f6f9be5f3",
+      "sound_commands": 31,
+      "pcm_identical": false,
+      "reference_pcm": "5f0f82208edeaf20bb61b6adff90951239b91e3cc855165cb8e2848cb114033d",
+      "current_pcm": "71ae28967a053483105f5cdeade43c5ff665e5094f45651ce55778ce58c8232a",
+      "rms_ratio": 0.999865,
+      "rms_correlation": 0.9999936
+    },
+    {
+      "case": "aes-wall",
+      "frames": 441,
+      "video_sha256": "3e022ad9acb86a88454af355d134f6f76d028ef730fbffb8c5bd011d9eab4991",
+      "inputs_sha256": "e8887f830878d9844ca1814c2806819973e762ef772befc147628bdc854b6e30",
+      "sound_commands": 36,
+      "pcm_identical": false,
+      "reference_pcm": "09800a664bbbb9565f40e0acf01c69f5c7a085580f476141987f3fa38d6a81f3",
+      "current_pcm": "7b796793787687ecf31ddfbb979fe4527eb35a903187268de5b392706a223e63",
+      "rms_ratio": 0.9999296,
+      "rms_correlation": 0.9999996
+    },
+    {
+      "case": "aes-legacy",
+      "frames": 3777,
+      "video_sha256": "18ac55381fbf74e9ef2e9a51c2c18668e57369b6e0602d944f7cdbd076a2fab3",
+      "inputs_sha256": "bbe16a7b98245549649bc13a8fd8a5f284037f603c32292748a4afb32e58b490",
+      "sound_commands": 475,
+      "pcm_identical": false,
+      "reference_pcm": "0f42a5d8f033eb214a20deaf418ffbdb78af2fc29b36781bf83c9263f197aa53",
+      "current_pcm": "3b0d1b879867857fdbcc04a0a367e88cf19f53499797ea173e5ffdc2cc767895",
+      "rms_ratio": 1.000011,
+      "rms_correlation": 0.9999704
+    },
+    {
+      "case": "mvs-win",
+      "frames": 3777,
+      "video_sha256": "bf5375a3cb965e321a7327bc87ac8c2ace6cb37b9fd4bf2243618e3e9aa48682",
+      "inputs_sha256": "2bf256f2fc7bb19b5b6151f0dc7c6fac123d482f83196145bf17f3971349c28e",
+      "sound_commands": 475,
+      "pcm_identical": false,
+      "reference_pcm": "3193c980d300577a1034d21d5e346e15c116518282636cef4dbd2fed5cee273a",
+      "current_pcm": "8a13c94c7c888e6866071c3d06464c352fbdbd9258c7c2af60d3b4e71609bd06",
+      "rms_ratio": 0.9997819,
+      "rms_correlation": 0.9999471
+    },
+    {
+      "case": "mvs-station",
+      "frames": 4209,
+      "video_sha256": "cbb96b2cd07bd8714e90e7ca8ca56381bc12bab177f9e53ad9bcb741041c25a2",
+      "inputs_sha256": "aeb9ac46f066be0c95597c177a67f5f62513d63d40c7792be5fd3739f13bc4bd",
+      "sound_commands": 475,
+      "pcm_identical": false,
+      "reference_pcm": "8ca89ca81c46c221589e7747a3c4e0285d6f561e0a605b3f8b49e9a95e311c29",
+      "current_pcm": "819a2c1b8d4ff4cada200e892364d5cccf7338970c5cd8bf5bb7d8d5b5f6f6d7",
+      "rms_ratio": 0.9999107,
+      "rms_correlation": 0.9999256
+    },
+    {
+      "case": "mvs-lose",
+      "frames": 2737,
+      "video_sha256": "caf7bfdcb1bf41b7190a453852834868f5c588451ecd1e531fa60052c8e07761",
+      "inputs_sha256": "be70accc0f1bf4811e7107465fc0a8a89270e492fdd86f59a0ba09efd417e41d",
+      "sound_commands": 31,
+      "pcm_identical": false,
+      "reference_pcm": "b10666c09c2761f961b01ce617b0d0d1c0bc7335c429d4fa7627ce774ad785f9",
+      "current_pcm": "66dea5388b4fd49bde2f9b4105df4f81662e990ce72b0d869fa6bc98a6278892",
+      "rms_ratio": 1.0000007,
+      "rms_correlation": 0.9999852
+    },
+    {
+      "case": "mvs-wall",
+      "frames": 441,
+      "video_sha256": "3e022ad9acb86a88454af355d134f6f76d028ef730fbffb8c5bd011d9eab4991",
+      "inputs_sha256": "aca1fcd9ba37a3230fcb39d590bcb0b86d582fe63b4819829b895e59e140551d",
+      "sound_commands": 36,
+      "pcm_identical": true,
+      "reference_pcm": "8a086a2e6515d8a817f9177a59c134f5e74a3211c7fa4e31c03165947921371e",
+      "current_pcm": "8a086a2e6515d8a817f9177a59c134f5e74a3211c7fa4e31c03165947921371e",
+      "rms_ratio": 1.0,
+      "rms_correlation": 1.0
+    },
+    {
+      "case": "mvs-legacy",
+      "frames": 3777,
+      "video_sha256": "18ac55381fbf74e9ef2e9a51c2c18668e57369b6e0602d944f7cdbd076a2fab3",
+      "inputs_sha256": "89c5df4eb1751dac500262dbe7e52aa91e1a0f80320e18aaa7ead24c67e7e2ad",
+      "sound_commands": 475,
+      "pcm_identical": false,
+      "reference_pcm": "3b0a1e3f1a75b3481dba39779aa6179ec48087c4a3cf030ce79a57f6be5d8305",
+      "current_pcm": "26be6cb63677941adc606e645611f1c55f4d883e14c5627b50bdbfb4a9e6e025",
+      "rms_ratio": 0.9999063,
+      "rms_correlation": 0.9999814
+    }
+  ],
+  "records": {
+    "aes": [
+      "practice 369 2 85",
+      "[]",
+      "idle 2486 3 310",
+      "[(310, 3, 'BZA')]",
+      "course 3526 2 2130",
+      "[(2130, 4, 'CZA'), (310, 3, 'BZA')]",
+      "idle 2486 3 310",
+      "[(2130, 4, 'CZA'), (310, 3, 'BZA'), (310, 3, 'DZA')]",
+      "aes OK"
+    ],
+    "mvs": [
+      "practice 369 2 85",
+      "[]",
+      "idle 2486 3 310",
+      "[(310, 3, 'BZA')]",
+      "course 3526 2 2130",
+      "[(2130, 4, 'CZA'), (310, 3, 'BZA')]",
+      "idle 2486 3 310",
+      "[(2130, 4, 'CZA'), (310, 3, 'BZA'), (310, 3, 'DZA')]",
+      "mvs OK"
+    ]
+  },
+  "reference": {
+    "cart": "8a36c6c30c0f0231845f0bde8555968b1f57d07fae3e3b55cd7b1606488998cc",
+    "code_bytes": 982518
+  },
+  "current": {
+    "cart": "6e2716c8e8c5cc43b759080ae623d5267b9108c2195c65e565c2d15b6f774d48",
+    "code_bytes": 982458
+  },
+  "frames": 29882,
+  "sound_commands": 2984
+}
