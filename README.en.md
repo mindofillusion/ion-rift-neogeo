@@ -31,3 +31,7 @@ Photo [*STUN Runner 1*](https://www.flickr.com/photos/52259888@N00/7306404130) b
 ## Neo Geo conversion credits
 
 An independent project directed by [mindofillusion](https://github.com/mindofillusion) and developed with OpenAI Codex. Ion Rift features its own course, artwork and voice cues. Unaffiliated with Atari or SNK. No BIOS included.
+
+## License
+
+The original Ion Rift code and documentation are available under the [MIT License](LICENSE). Third-party material retains its own terms, including the cabinet photograph by dan10things, licensed under [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/).

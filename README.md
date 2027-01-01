@@ -44,3 +44,7 @@ Photo [*STUN Runner 1*](https://www.flickr.com/photos/52259888@N00/7306404130) p
 ## Crédits de la conversion Neo Geo
 
 Projet indépendant dirigé par [mindofillusion](https://github.com/mindofillusion), développé avec Codex, l’agent de programmation d’OpenAI. Le tracé, les graphismes et les annonces sont propres à Ion Rift. Projet sans affiliation avec Atari ou SNK. Aucun BIOS fourni.
+
+## Licence
+
+Le code et la documentation propres à Ion Rift sont distribués sous [licence MIT](LICENSE). Les éléments de tiers conservent leurs conditions respectives, notamment la photographie de la borne par dan10things, sous [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/).
